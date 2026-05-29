@@ -27,7 +27,7 @@ This structure, originally drafted and designed using the **Draw.io** vector fra
 * **View (`WeatherApp` classes):** Builds the GUI window, handles glassmorphism style rules, and paints visual coordinates.
 * **Controller (`SwingWorker` asynchronous threads):** Offloads HTTP queries from the main Swing Event Dispatch Thread (EDT) to prevent UI freezing during low-bandwidth situations.
 
-## 🛠️Technical Stack & Dependencies
+## Technical Stack & Dependencies
 
 * **Platform:** Java SE 8 or higher
 * **UI Framework:** Java Swing (`javax.swing` & `java.awt`)
@@ -69,7 +69,7 @@ Run the compiled bytecode class:
 java WeatherApp
 ```
 
-## 📖 How to Use the App
+## How to Use the App
 
 1. **Search a Location:** Enter a city name (e.g., `London`) or exact coordinates (e.g., `35.6762,139.6503`) in the input box and press **Enter** or click  **Search Location** .
 2. **Convert Units:** Click the metric/imperial toggles at the top right to instantly recalculate all mathematical readouts.
@@ -83,7 +83,7 @@ The application has been engineered to withstand common client-side disruptions:
 * **Exponential Backoff Retry:** If a network request fails, the application automatically retries the connection up to 5 times (waiting 1s, 2s, 4s, 8s, and 16s respectively) before declaring a failure.
 * **Detailed Error Overlays:** Instead of swallowing errors or freezing up, the UI spawns a clean alert panel highlighting the specific network state (such as DNS failure or connection timeouts) to assist in quick diagnosis.
 
-## 🤝 Credits & Acknowledgements
+## Credits & Acknowledgements
 
 This project was built as an academic showcase for Advanced Object-Oriented Programming principles. Many thanks to the following frameworks, textbooks, and documentation sources that assisted in its realization:
 
